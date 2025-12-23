@@ -4,7 +4,7 @@ import com.mdtranspiler.enums.ListType;
 import java.util.List;
 
 public sealed interface MarkdownElement permits Heading, Paragraph, Codeblock, MarkdownList, ListItem, HorizontalRule,
-        Blockquote, InlineElement {
+                Blockquote, InlineElement {
 
 }
 
