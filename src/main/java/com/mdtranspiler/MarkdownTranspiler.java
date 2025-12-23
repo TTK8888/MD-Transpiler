@@ -13,9 +13,9 @@ public class MarkdownTranspiler {
         StringWriter sw = new StringWriter();
 
         try (BufferedReader br = new BufferedReader(sr)) {
-            String line;
-            line = br.readLine();
+            String line = "";
             while (line != null) {
+                line = br.readLine();
                 String htmlLine = parseLine(line);
                 if (!htmlLine.isEmpty()) {
                     sw.write(htmlLine);
@@ -30,6 +30,8 @@ public class MarkdownTranspiler {
     }
 
     private String parseLine(String line) {
+        // 1. Check for # tags
+
         return "";
     }
 
